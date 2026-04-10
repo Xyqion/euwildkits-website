@@ -1,0 +1,352 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>EUWILDKITS • euwildkits.folium.top</title>
+    <script src="https://cdn.tailwindcss.com"></script>
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css">
+    <style>
+        @import url('https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=Space+Grotesk:wght@500;600;700&display=swap');
+        
+        body { font-family: 'Inter', system_ui, sans-serif; }
+        .logo-font { font-family: 'Space Grotesk', sans-serif; }
+        
+        .hero-bg {
+            background: radial-gradient(circle at center, #1a0033 0%, #0a0a0a 70%);
+        }
+        
+        .neon-glow {
+            text-shadow: 0 0 20px #ff00ff, 0 0 40px #00ffff;
+        }
+        
+        .card-hover:hover {
+            transform: translateY(-4px);
+            box-shadow: 0 0 30px -5px #ff00ff;
+        }
+        
+        .navbar { backdrop-filter: blur(12px); }
+        
+        .particle {
+            position: absolute;
+            background: #ff00ff;
+            border-radius: 50%;
+            animation: particleFloat 18s linear infinite;
+            opacity: 0.15;
+        }
+        
+        @keyframes particleFloat {
+            0% { transform: translateY(100vh) scale(1); }
+            100% { transform: translateY(-100vh) scale(0.4); }
+        }
+        
+        .rank-card {
+            background: #111111;
+            border-radius: 20px;
+            padding: 28px;
+            border: 2px solid transparent;
+            transition: all 0.3s ease;
+        }
+        
+        .rank-card:hover {
+            border-color: #ff00ff;
+            transform: translateY(-4px);
+        }
+        
+        .cyan-border { border-color: #00ffff; }
+    </style>
+</head>
+<body class="bg-[#0a0a0a] text-white overflow-x-hidden">
+
+    <!-- NAVBAR -->
+    <nav class="navbar sticky top-0 z-50 bg-[#111111]/95 border-b border-[#ff00ff]/30">
+        <div class="max-w-screen-2xl mx-auto px-6 py-5 flex items-center justify-between">
+            <div class="flex items-center gap-x-3">
+                <img src="https://files.oaiusercontent.com/file-znF2I?se=2026-04-10T12%3A00%3A00Z&sp=r&sv=2024-08-04&sr=b&rscc=max-age%3D3628800%2C%20immutable&rscd=attachment%3B%20filename%3Dimage.png" 
+                     alt="EuWildkits Logo" class="w-11 h-11 object-contain">
+                <h1 class="logo-font text-4xl font-bold tracking-[-2px] neon-glow">EUWILDKITS</h1>
+            </div>
+
+            <div class="hidden md:flex items-center gap-x-8 text-sm font-medium">
+                <a href="#home" onclick="smoothScrollTo('home')" class="hover:text-[#ff00ff]">HOME</a>
+                <a href="#features" onclick="smoothScrollTo('features')" class="hover:text-[#ff00ff]">FEATURES</a>
+                <a href="#ranks" onclick="smoothScrollTo('ranks')" class="hover:text-[#ff00ff]">RANKS</a>
+                <a href="#community" onclick="smoothScrollTo('community')" class="hover:text-[#ff00ff]">COMMUNITY</a>
+            </div>
+
+            <div class="flex items-center gap-x-4">
+                <div onclick="copyIP()" class="cursor-pointer hidden md:flex items-center bg-[#1a1a1a] hover:bg-[#ff00ff]/10 border border-[#ff00ff]/30 rounded-3xl px-5 py-2 text-sm font-medium">
+                    <span class="font-mono mr-2">euwildkits.folium.top</span>
+                    <i class="fa-solid fa-copy"></i>
+                </div>
+
+                <a href="https://discord.gg/sJpUXhFPk5" target="_blank"
+                   class="bg-[#ff00ff] hover:bg-[#00ffff] text-black font-bold px-7 py-3 rounded-3xl text-sm uppercase tracking-widest flex items-center gap-x-2">
+                    <i class="fa-brands fa-discord"></i> DISCORD
+                </a>
+            </div>
+        </div>
+    </nav>
+
+    <!-- HERO -->
+    <section id="home" class="hero-bg min-h-screen flex items-center relative overflow-hidden">
+        <div id="particles" class="absolute inset-0 pointer-events-none"></div>
+        
+        <div class="max-w-screen-2xl mx-auto px-6 pt-20 md:pt-0 relative z-10">
+            <div class="grid md:grid-cols-2 gap-12 items-center">
+                <div class="text-center md:text-left">
+                    <div class="inline-flex items-center gap-x-2 bg-[#1a1a1a] border border-[#ff00ff]/30 text-[#ff00ff] text-sm font-medium px-6 py-2 rounded-3xl mb-6">
+                        <i class="fa-solid fa-bolt"></i> EU KITS SERVER • NOW LIVE
+                    </div>
+                    
+                    <h1 class="text-6xl md:text-7xl lg:text-8xl font-bold logo-font tracking-[-4px] neon-glow leading-none">
+                        EUWILDKITS
+                    </h1>
+                    <p class="mt-4 text-3xl text-[#00ffff]">WILD KITS • DAILY KEYS • CUSTOM MINES</p>
+                    
+                    <div class="mt-10 flex flex-wrap justify-center md:justify-start gap-4">
+                        <div onclick="copyIP()" class="cursor-pointer flex items-center bg-white/10 hover:bg-white/20 rounded-3xl px-8 py-5 text-xl font-mono">
+                            euwildkits.folium.top 
+                            <i class="fa-solid fa-copy ml-4 text-[#ff00ff]"></i>
+                        </div>
+                    </div>
+                    
+                    <div class="mt-10">
+                        <a href="https://discord.gg/sJpUXhFPk5" target="_blank"
+                           class="bg-[#ff00ff] hover:bg-[#00ffff] text-black font-bold text-lg px-10 py-5 rounded-3xl inline-flex items-center gap-x-3">
+                            JOIN DISCORD
+                        </a>
+                    </div>
+                </div>
+                
+                <div class="flex justify-center md:justify-end">
+                    <img src="https://files.oaiusercontent.com/file-znF2I?se=2026-04-10T12%3A00%3A00Z&sp=r&sv=2024-08-04&sr=b&rscc=max-age%3D3628800%2C%20immutable&rscd=attachment%3B%20filename%3Dimage.png" 
+                         alt="EuWildkits Logo" class="w-80 md:w-[420px] drop-shadow-2xl">
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- FEATURES -->
+    <section id="features" class="max-w-screen-2xl mx-auto px-6 py-20">
+        <div class="text-center mb-12">
+            <h2 class="text-5xl font-semibold">WHY EUWILDKITS?</h2>
+            <p class="text-zinc-400 mt-3">The best EU kits experience</p>
+        </div>
+        <div class="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-4 gap-6">
+            <div class="card-hover bg-[#111111] border border-[#ff00ff]/20 rounded-3xl p-8">
+                <div class="text-6xl mb-6">🔑</div>
+                <h3 class="text-2xl font-semibold">Daily Keys</h3>
+                <p class="text-zinc-400 mt-3">Coal, Iron, Gold, Diamond &amp; Netherite keys every 24 hours</p>
+            </div>
+            <div class="card-hover bg-[#111111] border border-[#00ffff]/20 rounded-3xl p-8">
+                <div class="text-6xl mb-6">⛏️</div>
+                <h3 class="text-2xl font-semibold">Custom Mines</h3>
+                <p class="text-zinc-400 mt-3">Exclusive warp mines for every rank + seasonal mines</p>
+            </div>
+            <div class="card-hover bg-[#111111] border border-[#ff00ff]/20 rounded-3xl p-8">
+                <div class="text-6xl mb-6">⚔️</div>
+                <h3 class="text-2xl font-semibold">Kits PVP</h3>
+                <p class="text-zinc-400 mt-3">Fast-paced kits battles and ranked arenas</p>
+            </div>
+            <div class="card-hover bg-[#111111] border border-[#00ffff]/20 rounded-3xl p-8">
+                <div class="text-6xl mb-6">🎟️</div>
+                <h3 class="text-2xl font-semibold">Events &amp; Rewards</h3>
+                <p class="text-zinc-400 mt-3">Weekly events, giveaways and massive prizes</p>
+            </div>
+        </div>
+    </section>
+
+    <!-- PREMIUM RANKS - Updated without /month -->
+    <section id="ranks" class="bg-black py-20">
+        <div class="max-w-screen-2xl mx-auto px-6">
+            <div class="flex flex-col md:flex-row justify-between items-baseline mb-12">
+                <div>
+                    <h2 class="text-5xl font-bold">PREMIUM RANKS</h2>
+                    <p class="text-zinc-400">Support the server and get powerful perks</p>
+                </div>
+                <a href="https://discord.gg/sJpUXhFPk5" target="_blank"
+                   class="text-[#ff00ff] font-medium flex items-center gap-x-2 hover:gap-x-4">
+                    OPEN FULL SHOP IN DISCORD <i class="fa-solid fa-arrow-right"></i>
+                </a>
+            </div>
+
+            <div class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-8">
+                <!-- Coal -->
+                <div class="rank-card">
+                    <div class="flex justify-between items-start">
+                        <div>
+                            <h3 class="text-[#ff00ff] text-2xl font-bold">COAL RANK</h3>
+                            <div class="text-5xl font-bold mt-2 text-[#ff00ff]">$2.50</div>
+                        </div>
+                        <div class="text-5xl">⚫</div>
+                    </div>
+                    <p class="mt-8 text-sm text-zinc-400">Coal key every 24h • Access to /warp mine Coal</p>
+                    <div class="mt-10 h-12 bg-[#ff00ff] text-black font-bold rounded-3xl flex items-center justify-center text-sm cursor-default">BUY NOW</div>
+                </div>
+
+                <!-- Iron -->
+                <div class="rank-card cyan-border">
+                    <div class="flex justify-between items-start">
+                        <div>
+                            <h3 class="text-[#00ffff] text-2xl font-bold">IRON RANK</h3>
+                            <div class="text-5xl font-bold mt-2 text-[#00ffff]">$4.50</div>
+                        </div>
+                        <div class="text-5xl">⚪</div>
+                    </div>
+                    <p class="mt-8 text-sm text-zinc-400">Coal + Iron key • Access to Coal &amp; Iron mines</p>
+                    <div class="mt-10 h-12 bg-[#00ffff] text-black font-bold rounded-3xl flex items-center justify-center text-sm cursor-default">BUY NOW</div>
+                </div>
+
+                <!-- Gold -->
+                <div class="rank-card">
+                    <div class="flex justify-between items-start">
+                        <div>
+                            <h3 class="text-[#ff00ff] text-2xl font-bold">GOLD RANK</h3>
+                            <div class="text-5xl font-bold mt-2 text-[#ff00ff]">$6.50</div>
+                        </div>
+                        <div class="text-5xl">🟡</div>
+                    </div>
+                    <p class="mt-8 text-sm text-zinc-400">Coal, Iron + Gold key • Access to Gold mine</p>
+                    <div class="mt-10 h-12 bg-[#ff00ff] text-black font-bold rounded-3xl flex items-center justify-center text-sm cursor-default">BUY NOW</div>
+                </div>
+
+                <!-- Diamond -->
+                <div class="rank-card cyan-border">
+                    <div class="flex justify-between items-start">
+                        <div>
+                            <h3 class="text-[#00ffff] text-2xl font-bold">DIAMOND RANK</h3>
+                            <div class="text-5xl font-bold mt-2 text-[#00ffff]">$9.99</div>
+                        </div>
+                        <div class="text-5xl">🔷</div>
+                    </div>
+                    <p class="mt-8 text-sm text-zinc-400">All previous + Diamond key • Access to Diamond mine</p>
+                    <div class="mt-10 h-12 bg-[#00ffff] text-black font-bold rounded-3xl flex items-center justify-center text-sm cursor-default">BUY NOW</div>
+                </div>
+
+                <!-- Netherite -->
+                <div class="rank-card">
+                    <div class="flex justify-between items-start">
+                        <div>
+                            <h3 class="text-[#ff00ff] text-2xl font-bold">NETHERITE RANK</h3>
+                            <div class="text-5xl font-bold mt-2 text-[#ff00ff]">$12.99</div>
+                        </div>
+                        <div class="text-5xl">⚡</div>
+                    </div>
+                    <p class="mt-8 text-sm text-zinc-400">All previous + Netherite key • Access to all mines</p>
+                    <div class="mt-10 h-12 bg-[#ff00ff] text-black font-bold rounded-3xl flex items-center justify-center text-sm cursor-default">BUY NOW</div>
+                </div>
+
+                <!-- Custom -->
+                <div class="rank-card cyan-border">
+                    <div class="flex justify-between items-start">
+                        <div>
+                            <h3 class="text-[#00ffff] text-2xl font-bold">CUSTOM RANK</h3>
+                            <div class="text-5xl font-bold mt-2 text-[#00ffff]">$19.99</div>
+                        </div>
+                        <div class="text-5xl">🌟</div>
+                    </div>
+                    <p class="mt-8 text-sm text-zinc-400">All perks + Custom key • Your own custom mine</p>
+                    <div class="mt-10 h-12 bg-[#00ffff] text-black font-bold rounded-3xl flex items-center justify-center text-sm cursor-default">BUY NOW</div>
+                </div>
+            </div>
+
+            <!-- Ticket instruction -->
+            <div class="mt-16 text-center bg-[#1a1a1a] rounded-3xl p-10 max-w-2xl mx-auto">
+                <p class="text-xl font-medium">To purchase any rank, open a ticket in our Discord</p>
+                <a href="https://discord.gg/sJpUXhFPk5" target="_blank"
+                   class="mt-8 inline-flex items-center bg-[#ff00ff] text-black font-bold px-10 py-5 rounded-3xl text-xl hover:bg-[#00ffff]">
+                    <i class="fa-brands fa-discord mr-3"></i>
+                    OPEN TICKET IN DISCORD
+                </a>
+            </div>
+        </div>
+    </section>
+
+    <!-- JOIN INSTRUCTIONS -->
+    <section class="max-w-screen-2xl mx-auto px-6 py-20 bg-[#111111]">
+        <div class="flex flex-col md:flex-row gap-12 items-center">
+            <div class="md:w-1/2">
+                <h2 class="text-5xl font-semibold mb-6">HOW TO JOIN</h2>
+                <div class="space-y-8">
+                    <div class="flex gap-x-6">
+                        <div class="w-12 h-12 bg-[#ff00ff] text-black rounded-2xl flex items-center justify-center text-3xl">1</div>
+                        <div><h4 class="text-xl font-semibold">Open Minecraft</h4><p class="text-zinc-400">Java 1.21+</p></div>
+                    </div>
+                    <div class="flex gap-x-6">
+                        <div class="w-12 h-12 bg-[#ff00ff] text-black rounded-2xl flex items-center justify-center text-3xl">2</div>
+                        <div><h4 class="text-xl font-semibold">Add Server</h4><p class="text-zinc-400">Multiplayer → Add Server</p></div>
+                    </div>
+                    <div class="flex gap-x-6">
+                        <div class="w-12 h-12 bg-[#ff00ff] text-black rounded-2xl flex items-center justify-center text-3xl">3</div>
+                        <div>
+                            <h4 class="text-xl font-semibold">Enter IP</h4>
+                            <div class="font-mono text-2xl bg-black px-6 py-4 rounded-3xl mt-3 flex items-center">
+                                euwildkits.folium.top
+                                <button onclick="copyIP()" class="ml-auto text-[#ff00ff]"><i class="fa-solid fa-copy"></i></button>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+            <div class="md:w-1/2 text-center">
+                <i class="fa-solid fa-cube text-8xl text-[#ff00ff]"></i>
+                <p class="mt-6 text-xl">Supported Versions: 1.21+</p>
+            </div>
+        </div>
+    </section>
+
+    <!-- DISCORD -->
+    <section id="community" class="max-w-screen-2xl mx-auto px-6 py-20">
+        <div class="bg-[#111111] rounded-3xl p-12 text-center">
+            <i class="fa-brands fa-discord text-7xl text-[#ff00ff] mb-6"></i>
+            <h2 class="text-5xl font-semibold">Join Our Discord</h2>
+            <p class="text-xl text-zinc-400 mt-4">Support • Events • Rank purchases</p>
+            <a href="https://discord.gg/sJpUXhFPk5" target="_blank"
+               class="mt-8 inline-flex items-center bg-[#ff00ff] text-black font-bold px-10 py-5 rounded-3xl text-xl">
+                JOIN DISCORD →
+            </a>
+        </div>
+    </section>
+
+    <!-- FOOTER -->
+    <footer class="bg-black py-12 border-t border-[#ff00ff]/20">
+        <div class="max-w-screen-2xl mx-auto px-6 text-center">
+            <div class="flex items-center justify-center gap-x-3">
+                <img src="https://files.oaiusercontent.com/file-znF2I?se=2026-04-10T12%3A00%3A00Z&sp=r&sv=2024-08-04&sr=b&rscc=max-age%3D3628800%2C%20immutable&rscd=attachment%3B%20filename%3Dimage.png" 
+                     alt="Logo" class="w-9 h-9">
+                <span class="logo-font text-3xl">EUWILDKITS</span>
+            </div>
+            <p class="text-zinc-400 mt-4">© 2026 EuWildkits • euwildkits.folium.top</p>
+        </div>
+    </footer>
+
+    <script>
+        function copyIP() {
+            navigator.clipboard.writeText("euwildkits.folium.top").then(() => {
+                alert("✅ IP copied: euwildkits.folium.top");
+            });
+        }
+
+        function smoothScrollTo(id) {
+            document.getElementById(id).scrollIntoView({ behavior: "smooth" });
+        }
+
+        function createParticles() {
+            const container = document.getElementById('particles');
+            for (let i = 0; i < 50; i++) {
+                const p = document.createElement('div');
+                p.className = 'particle';
+                p.style.left = Math.random() * 100 + 'vw';
+                p.style.width = Math.random() * 6 + 3 + 'px';
+                p.style.height = p.style.width;
+                p.style.animationDuration = (Math.random() * 15 + 15) + 's';
+                p.style.animationDelay = '-' + Math.random() * 25 + 's';
+                container.appendChild(p);
+            }
+        }
+
+        window.onload = createParticles;
+    </script>
+</body>
+</html>
